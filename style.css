@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(139, 139, 139);
+  display: flex;
+}
+main section.designArea {
+  width: 80%;
+  background-color: lightseagreen;
+  position: relative;
+}
+main section.designArea div.toolsBottom {
+  position: absolute;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+main section.designArea div.toolsBottom .shapes {
+  display: flex;
+  gap: 1px;
+}
+main section.designArea div.toolsBottom .shapes .defaultShape {
+  padding: 6px 6px;
+  border-radius: 5px;
+  line-height: 0;
+}
+main section.designArea div.toolsBottom .shapes .defaultShape img {
+  width: 20px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section.designArea div.toolsBottom .shapes button.shapeSelect {
+  border: none;
+  outline: none;
+  background-color: rgba(220, 220, 220, 0);
+  padding: 0px 3px;
+  border-radius: 3px;
+  line-height: 0;
+}
+main section.designArea div.toolsBottom .shapes button.shapeSelect img {
+  width: 10px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu {
+  width: 280px;
+  background-color: rgb(30, 30, 30);
+  padding: 10px;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  display: none;
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu div.shape {
+  padding: 6px 5px;
+  border-radius: 5px;
+  cursor: default;
+  display: flex;
+  justify-content: space-between;
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu div.shape div.left {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu div.shape div.left img.tick {
+  visibility: hidden;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu div.shape div.left img {
+  width: 15px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu div.shape div.left p {
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu div.shape div.right p {
+  font-size: 12px;
+  font-weight: 600;
+  width: 20px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.658);
+}
+main section.designArea div.toolsBottom .shapes .shapeMenu div.shape:hover {
+  background-color: rgb(13, 153, 255);
+}
+main section.designArea div.toolsBottom .textTool {
+  padding: 6px 6px;
+  border-radius: 5px;
+  line-height: 0;
+}
+main section.designArea div.toolsBottom .textTool img {
+  width: 20px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section.toolsRight {
+  width: 20%;
+  background-color: rgb(255, 255, 255);
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    // line-height: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(139, 139, 139);
+    display: flex;
+
+    section.designArea {
+        width: 80%;
+        background-color: lightseagreen;
+        position: relative;
+
+        div.toolsBottom {
+            position: absolute;
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            display: flex;
+            gap: 10px;
+            bottom: 5%;
+            left: 50%;
+            transform: translateX(-50%);
+
+            .shapes {
+                display: flex;
+                gap: 1px;
+
+                .defaultShape {
+                    // background-color: rgb(13, 153, 255);
+                    padding: 6px 6px;
+                    border-radius: 5px;
+                    line-height: 0;
+
+                    img {
+                        width: 20px;
+                        object-fit: cover;
+                    }
+                }
+
+                button.shapeSelect {
+                    border: none;
+                    outline: none;
+                    background-color: rgba(220, 220, 220, 0);
+                    padding: 0px 3px;
+                    border-radius: 3px;
+                    line-height: 0;
+
+                    img {
+                        width: 10px;
+                        object-fit: cover;
+                    }
+                }
+
+                .shapeMenu {
+                    width: 280px;
+                    background-color: rgb(30, 30, 30);
+                    padding: 10px;
+                    border-radius: 10px;
+                    position: absolute;
+                    bottom: 110%;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1px;
+
+                    display: none;
+                    
+                    div.shape {
+                        // background-color: rgb(13,153,255);
+                        padding: 6px 5px;
+                        border-radius: 5px;
+                        cursor:default;
+                        display: flex;
+                        justify-content: space-between;
+
+                        div.left {
+                            width: 100%;
+                            display: flex;
+                            gap: 10px;
+
+                            img.tick {
+                                visibility: hidden;
+                                object-fit: cover;
+                            }
+
+                            img {
+                                width: 15px;
+                                object-fit: cover;
+                            }
+
+                            p {
+                                font-size: 12px;
+                                font-weight: 600;
+                                color: white;
+                            }
+                        }
+
+                        div.right {
+                            p {
+                                font-size: 12px;
+                                font-weight: 600;
+                                width: 20px;
+                                text-align: center;
+                                color: rgba(255, 255, 255, 0.658);
+                            }
+                        }
+                    }
+                    div.shape:hover{
+                        background-color: rgb(13,153,255);
+                    }
+                }
+            }
+
+            .textTool {
+                // background-color: rgb(13,153,255);
+                padding: 6px 6px;
+                border-radius: 5px;
+                line-height: 0;
+
+                img {
+                    width: 20px;
+                    object-fit: cover;
+                }
+            }
+        }
+    }
+
+    section.toolsRight {
+        width: 20%;
+        background-color: rgb(255, 255, 255);
+    }
+}
